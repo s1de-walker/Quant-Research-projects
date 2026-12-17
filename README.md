@@ -39,4 +39,4 @@ Quant research projects where I apply probability and statistics concepts such a
 
 
 ### Python Drills
-[targeted practise: Python for PM and AM]()
+[targeted practise: Python for PM and AM](https://github.com/s1de-walker/Quant-Research-projects/blob/main/Python%20for%20PM%20and%20AM%20drills/targeted%20practise.ipynb)
